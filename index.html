@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método P.R.O.V.A. — Do material ao simulado com IA para Concursos e Vestibulares</title>
+<meta name="description" content="Kit de estudos com IA para concursos e vestibulares: transforme suas apostilas e resumos em simulados com gabarito verificado na fonte e revise exatamente o que você errou. R$ 19,90, pagamento único, garantia de 7 dias.">
+<meta property="og:title" content="Método P.R.O.V.A. — estudos com IA para concursos e vestibulares">
+<meta property="og:description" content="Sua prova não é feita de resumos. Seu estudo também não deveria ser. R$ 19,90, pagamento único, garantia de 7 dias.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F4EFE6; --papel-2:#EDE5D6; --grafite:#181818; --vinho:#7A1C24;
+  --cinza:#5A554C; --linha:#D8CFBB; --branco:#FFFDF8;
+  --raio:18px; --raio-interno:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--papel);color:var(--grafite);font-family:'Archivo',sans-serif;font-size:18px;line-height:1.55;
+  background-image:radial-gradient(rgba(24,24,24,.035) 1px,transparent 1px);background-size:22px 22px}
+.wrap{width:min(680px,88%);margin:0 auto}
+h1,h2,h3{font-family:'Fraunces',serif;line-height:1.12;letter-spacing:-.01em}
+h2{font-size:clamp(28px,7vw,40px);margin-bottom:14px}
+section{padding:52px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--vinho);margin-bottom:14px}
+.virada{color:var(--vinho);font-style:italic}
+p.lead{font-size:19px;color:#33302A}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:62px;padding:16px 26px;
+  background:var(--grafite);color:var(--papel);font-weight:700;font-size:18px;text-decoration:none;
+  border-radius:999px;border:1px solid transparent;
+  box-shadow:0 1px 2px rgba(24,24,24,.18),0 10px 24px -10px rgba(24,24,24,.45);
+  transition:transform .15s ease,background .15s ease}
+.cta:active{transform:scale(.96)}
+@media(hover:hover){.cta:hover{background:#000}}
+.cta:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--vinho);outline-offset:3px}
+.garantia-linha{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;font-size:15px;color:var(--cinza);text-align:center}
+.garantia-linha svg{flex:none;color:var(--vinho)}
+/* topo */
+.topo{display:flex;justify-content:space-between;align-items:center;padding:20px 0 8px}
+.logo{font-family:'Fraunces',serif;font-weight:700;font-size:20px;letter-spacing:.04em}
+.logo span{color:var(--vinho)}
+.topo .preco-topo{font-weight:700;font-size:15px}
+/* hero */
+.hero{padding:36px 0 48px}
+.hero h1{font-size:clamp(38px,10.5vw,58px);margin-bottom:18px}
+.hero .lead{margin-bottom:26px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1px solid var(--linha);background:var(--branco);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+/* dor */
+.dor{background:var(--grafite);color:var(--papel)}
+.dor .eyebrow{color:#E8B4B8}
+.dor p{color:#E4DED0;margin-bottom:14px}
+.dor strong{color:#fff}
+.dor .frase{font-family:'Fraunces',serif;font-size:clamp(24px,6vw,32px);line-height:1.25;color:#fff;margin-top:22px}
+/* passos */
+.passos{display:grid;gap:14px;margin-top:26px}
+.passo{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:24px;
+  box-shadow:0 1px 2px rgba(24,24,24,.05),0 12px 28px -18px rgba(24,24,24,.35)}
+.passo .num{font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:var(--vinho);letter-spacing:.14em}
+.passo h3{font-size:23px;margin:6px 0 8px}
+.passo p{color:#3A372F;font-size:17px}
+/* recebe */
+.recebe{background:var(--papel-2)}
+.itens{display:grid;gap:12px;margin-top:24px}
+.item{display:flex;gap:14px;background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);padding:20px}
+.item .icone{flex:none;width:44px;height:44px;border-radius:var(--raio-interno);background:var(--papel);
+  display:flex;align-items:center;justify-content:center;color:var(--vinho)}
+.item h3{font-size:20px;margin-bottom:4px}
+.item p{font-size:16px;color:#3A372F}
+/* serve */
+.serve-grid{display:grid;gap:14px;margin-top:24px}
+.serve-card{border-radius:var(--raio);padding:24px;border:1px solid var(--linha);background:var(--branco)}
+.serve-card.nao{background:transparent}
+.serve-card h3{font-size:21px;margin-bottom:12px}
+.serve-card ul{list-style:none;display:grid;gap:10px;font-size:16.5px}
+.serve-card li{display:flex;gap:10px}
+.serve-card li svg{flex:none;margin-top:3px}
+.serve-card.sim li svg{color:var(--vinho)}
+.serve-card.nao li{color:var(--cinza)}
+/* preco */
+.preco-card{background:var(--branco);border:1.5px solid var(--grafite);border-radius:24px;padding:30px 24px;text-align:center;
+  box-shadow:0 2px 4px rgba(24,24,24,.06),0 24px 44px -22px rgba(24,24,24,.4)}
+.preco-card .rotulo{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cinza)}
+.preco{font-family:'Fraunces',serif;font-size:clamp(54px,15vw,72px);font-weight:700;line-height:1.05;margin:8px 0 2px}
+.preco small{font-size:.42em;font-weight:600}
+.unico{color:var(--cinza);font-size:16px;margin-bottom:22px}
+.preco-lista{list-style:none;text-align:left;display:grid;gap:9px;font-size:16.5px;margin:0 auto 24px;max-width:420px}
+.preco-lista li{display:flex;gap:10px}
+.preco-lista svg{flex:none;margin-top:3px;color:var(--vinho)}
+.pagamentos{margin-top:14px;font-size:14.5px;color:var(--cinza)}
+/* faq */
+.faq details{border-bottom:1px solid var(--linha);padding:18px 2px}
+.faq summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:'Fraunces',serif;color:var(--vinho);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:10px;color:#3A372F;font-size:16.5px}
+/* final + rodape */
+.final{text-align:center}
+.final h2{margin-bottom:12px}
+.final p{color:#3A372F;margin-bottom:26px}
+footer{padding:34px 0 120px;border-top:1px solid var(--linha);font-size:14px;color:var(--cinza);text-align:center}
+footer p{margin-bottom:8px}
+/* barra fixa mobile */
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(244,239,230,.94);
+  backdrop-filter:blur(10px);border-top:1px solid var(--linha);padding:12px 6% calc(12px + env(safe-area-inset-bottom));
+  display:flex;align-items:center;gap:14px;transform:translateY(110%);transition:transform .25s ease}
+.barra-fixa.visivel{transform:none}
+.barra-fixa .valor{line-height:1.15}
+.barra-fixa .valor strong{font-family:'Fraunces',serif;font-size:24px;display:block}
+.barra-fixa .valor span{font-size:13px;color:var(--cinza)}
+.barra-fixa .cta{flex:1;min-height:56px;font-size:17px}
+@media(min-width:760px){
+  .passos{grid-template-columns:repeat(3,1fr)}
+  .serve-grid{grid-template-columns:1fr 1fr}
+  .barra-fixa{display:none}
+  footer{padding-bottom:44px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="wrap topo">
+  <div class="logo">MÉTODO <span>P.R.O.V.A.</span></div>
+  <div class="preco-topo">R$ 19,90</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Concursos e vestibulares · estudos com IA</p>
+    <h1>Sua prova não é feita de resumos. Seu estudo também <span class="virada">não deveria</span> ser.</h1>
+    <p class="lead">O Método P.R.O.V.A. transforma as apostilas e resumos que você já tem em simulados com gabarito verificado na fonte — e te mostra exatamente o que revisar a partir dos seus erros.</p>
+    <a class="cta" href="https://pay.hotmart.com/K108865973B">Quero o kit por R$ 19,90</a>
+    <p class="garantia-linha">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+      Garantia incondicional de 7 dias · pagamento único, sem mensalidade
+    </p>
+    <div class="hero-meta">
+      <span class="chip">8 comandos prontos pra copiar</span>
+      <span class="chip">Guia em PDF</span>
+      <span class="chip">Planner de revisão</span>
+      <span class="chip">Funciona com IA gratuita</span>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="dor">
+  <div class="wrap">
+    <p class="eyebrow">O problema</p>
+    <h2>Você relê o resumo, acha que aprendeu — e trava na questão.</h2>
+    <p>Reler dá sensação de familiaridade, não de domínio. Na hora da prova, a banca cobra aplicação: questão nova, pegadinha, gabarito que você nunca treinou.</p>
+    <p>E pedir “faça um simulado” pra IA sem método tem outro risco: <strong>a IA inventa gabarito</strong>. Você estuda a resposta errada achando que acertou.</p>
+    <p class="frase">Estudar é responder, errar, conferir na fonte e revisar o erro. O resto é leitura.</p>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Como funciona</p>
+    <h2>Do seu material ao treino, em 3 passos</h2>
+    <div class="passos">
+      <article class="passo">
+        <div class="num">PASSO 01</div>
+        <h3>Prepare a fonte</h3>
+        <p>Você reúne o material da sua banca ou do seu vestibular — apostila, PDF, resumo — e preenche a Ficha da Prova: edital, matérias e data.</p>
+      </article>
+      <article class="passo">
+        <div class="num">PASSO 02</div>
+        <h3>Gere e responda</h3>
+        <p>Com os comandos do kit, a IA monta questões a partir do seu material. Você responde antes de ver qualquer gabarito — é aí que o aprendizado acontece.</p>
+      </article>
+      <article class="passo">
+        <div class="num">PASSO 03</div>
+        <h3>Verifique e revise</h3>
+        <p>Cada gabarito é conferido na fonte, não aceito de olhos fechados. Seus erros viram registro no planner e pauta da próxima revisão.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE RECEBE -->
+<section class="recebe">
+  <div class="wrap">
+    <p class="eyebrow">O que você recebe</p>
+    <h2>Um kit, quatro arquivos, zero enrolação</h2>
+    <div class="itens">
+      <article class="item">
+        <div class="icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div>
+        <div><h3>Guia completo do método (PDF)</h3>
+        <p>O passo a passo do método, do diagnóstico do material à revisão dos erros, com casos práticos resolvidos.</p></div>
+      </article>
+      <article class="item">
+        <div class="icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></div>
+        <div><h3>Kit Interativo do Aluno — 8 comandos</h3>
+        <p>Comandos prontos pra copiar e colar na sua IA (ChatGPT, Claude, Gemini, NotebookLM): diagnóstico, simulado, tutor ativo, verificação de gabarito e mais. Abre no navegador do celular ou do computador.</p></div>
+      </article>
+      <article class="item">
+        <div class="icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18M9 4v17"/></svg></div>
+        <div><h3>Planner de Revisão (planilha)</h3>
+        <p>Ficha da Prova, sessões, prioridades, registro de erros e checklist — com cálculos automáticos. Abre no Excel, Google Planilhas ou LibreOffice.</p></div>
+      </article>
+      <article class="item">
+        <div class="icone"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
+        <div><h3>Bônus: Prompts que funcionam</h3>
+        <p>Prompts extras testados para as situações mais comuns de quem estuda pra concurso e vestibular com IA.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PRA QUEM SERVE / NÃO SERVE -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Honestidade primeiro</p>
+    <h2>Pra quem serve — e pra quem <span class="virada">não</span> serve</h2>
+    <div class="serve-grid">
+      <article class="serve-card sim">
+        <h3>Serve pra você se…</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Você estuda pra concurso ou vestibular e já tem material (apostila, PDF, resumo).</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Você usa IA gratuita e quer parar de aceitar gabarito sem conferir.</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Você quer transformar erro em pauta de revisão, não em frustração.</li>
+        </ul>
+      </article>
+      <article class="serve-card nao">
+        <h3>Não serve se…</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>Você procura promessa de aprovação. Nenhum kit controla a sua nota — este também não promete.</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>Você quer conteúdo pronto da sua banca. O kit trabalha sobre o material que você já tem.</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>Você não vai responder questão nenhuma. Sem treino, método nenhum faz milagre.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PREÇO + GARANTIA -->
+<section id="preco">
+  <div class="wrap">
+    <div class="preco-card">
+      <p class="rotulo">Método P.R.O.V.A. · kit completo</p>
+      <p class="preco"><small>R$</small> 19,90</p>
+      <p class="unico">Pagamento único. Sem mensalidade, sem renovação automática.</p>
+      <ul class="preco-lista">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Guia completo do método em PDF</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Kit Interativo com 8 comandos + bônus</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Planner de Revisão em planilha</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Arquivos seus, pra usar no seu ritmo</li>
+      </ul>
+      <a class="cta" href="https://pay.hotmart.com/K108865973B">Comprar agora por R$ 19,90</a>
+      <p class="garantia-linha">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+        Garantia incondicional de 7 dias: se não for pra você, peça o reembolso pela Hotmart.
+      </p>
+      <p class="pagamentos">Pix, cartão e boleto · compra processada pela Hotmart</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <p class="eyebrow">Perguntas frequentes</p>
+    <h2>Antes de comprar</h2>
+    <details>
+      <summary>Preciso pagar alguma IA?</summary>
+      <p>Não. Os comandos foram feitos pra funcionar nas versões gratuitas de ChatGPT, Claude, Gemini e NotebookLM. Se você já assina alguma, ótimo — mas não é requisito.</p>
+    </details>
+    <details>
+      <summary>Serve pro meu concurso / vestibular?</summary>
+      <p>Serve pra qualquer prova em que você tenha material de estudo: o método trabalha sobre a sua apostila, o seu PDF e o seu edital — não é conteúdo fechado de uma banca só. Você preenche a Ficha da Prova com a sua banca, matérias e data.</p>
+    </details>
+    <details>
+      <summary>A IA não inventa o gabarito?</summary>
+      <p>Pode inventar — e é exatamente por isso que o método existe. Um dos comandos é dedicado a verificar o gabarito na fonte antes de você confiar nele. Você aprende a desconfiar do jeito certo, em vez de estudar resposta errada.</p>
+    </details>
+    <details>
+      <summary>Como recebo o kit?</summary>
+      <p>Depois da compra, a Hotmart envia o acesso pro seu e-mail. Você baixa os arquivos e abre no celular ou no computador: PDF em qualquer leitor, kit interativo no navegador e planner no Excel, Google Planilhas ou LibreOffice.</p>
+    </details>
+    <details>
+      <summary>Isso garante minha aprovação?</summary>
+      <p>Não — e desconfie de quem promete isso. O kit organiza seu treino e sua revisão; quem responde as questões e constrói a nota é você. O que ele garante é método, não resultado.</p>
+    </details>
+    <details>
+      <summary>E se eu não gostar?</summary>
+      <p>Você tem 7 dias de garantia incondicional, conforme o Código de Defesa do Consumidor. Dentro desse prazo, peça o reembolso pela própria Hotmart, sem precisar justificar.</p>
+    </details>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2>Troque a releitura pelo <span class="virada">treino</span>.</h2>
+    <p>Seu material já está aí. Falta transformar ele em questão, gabarito conferido e revisão do que você errou.</p>
+    <a class="cta" href="https://pay.hotmart.com/K108865973B">Quero o Método P.R.O.V.A. por R$ 19,90</a>
+    <p class="garantia-linha">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+      Garantia de 7 dias · pagamento único
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Método P.R.O.V.A.</strong> — kit de estudos com IA para concursos e vestibulares.</p>
+    <p>Produto digital entregue pela Hotmart. Suporte pelo canal da sua compra na Hotmart.</p>
+    <p>Este material é de preparação: use nos estudos, respeite o edital e as regras da sua prova. Nenhum resultado é prometido.</p>
+  </div>
+</footer>
+
+<!-- BARRA FIXA MOBILE -->
+<div class="barra-fixa" id="barraFixa">
+  <div class="valor"><strong>R$ 19,90</strong><span>único · garantia 7 dias</span></div>
+  <a class="cta" href="https://pay.hotmart.com/K108865973B">Comprar o kit</a>
+</div>
+
+<script>
+(function(){
+  var barra=document.getElementById('barraFixa');
+  function aoRolar(){ barra.classList.toggle('visivel', window.scrollY>window.innerHeight*0.85); }
+  window.addEventListener('scroll',aoRolar,{passive:true}); aoRolar();
+})();
+</script>
+</body>
+</html>
